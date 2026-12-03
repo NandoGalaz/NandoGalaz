@@ -1,4 +1,4 @@
-# _Tervetuloa_, This is Fernando ;)
+# Greetings,
 
 **Doctoral researcher & scientific software developer** at [Tampere University](https://www.tuni.fi/en/people/fernando-galazprieto), specializing in applied mathematics (computational neuroscience and personalized brain stimulation).
 
