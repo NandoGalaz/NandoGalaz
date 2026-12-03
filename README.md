@@ -1,41 +1,28 @@
 # Hi, I'm Fernando 👋
 
-**Doctoral researcher & scientific software developer** with a background in quality assurance engineering. I work at the intersection of applied mathematics, computational neuroscience and biomedical engineering, developing numerical methods for brain imaging and personalized electrical brain stimulation at [Tampere University](https://www.tuni.fi/en/people/fernando-galazprieto).
+**Doctoral researcher & scientific software developer** at [Tampere University](https://www.tuni.fi/en/people/fernando-galazprieto), specializing in computational neuroscience and personalized brain stimulation.
 
-🔎 **Research opportunities:** Postdoctoral research and interdisciplinary collaborations in computational neuroscience, scientific computing and biomedical engineering.
+🔎 **Research opportunities:** Postdoctoral positions and research collaborations.
 
 🌐 [University profile](https://www.tuni.fi/en/people/fernando-galazprieto) · 📚 [Publications](https://researchportal.tuni.fi/en/persons/fernando-galaz-prieto/) · 🆔 [ORCID](https://orcid.org/0000-0001-7000-4320)
 
 ## 🔬 Research interests
 
-**Computational neuroscience and neuroimaging**
-- EEG, MEG and stereotactic EEG forward and inverse modeling
-- Finite element (FEM) discretization of multi-compartment head models
-- Electrophysiological source localization and numerical inverse problems
-
-**Personalized electrical brain stimulation**
-- Transcranial electrical stimulation (tES) and deep brain stimulation (DBS)
-- Multi-electrode stimulation optimization, focality and intensity
-- Uncertainty quantification and sensitivity analysis
+- EEG/MEG forward and inverse modeling
+- Finite element head modeling and source localization
+- tES/DBS optimization and uncertainty quantification
 
 ## 💼 Experience
 
-**Doctoral Researcher** · Tampere University, Finland
+**Doctoral Researcher** · Tampere University — Computational modeling, optimization and scientific software development.
 
-- Develop numerical methods for electrophysiological source imaging and electrical brain stimulation.
-- Implement adaptive tetrahedral meshing, GPU-accelerated finite element modeling and complete electrode models.
-- Develop and evaluate optimization methods for electrode current patterns in non-invasive and invasive stimulation.
-- Contribute to open-source scientific software and interoperability between neuroimaging toolboxes.
-
-**Quality Assurance Engineer**
-
-- Software testing, validation and quality assurance.
+**Quality Assurance Engineer** — Software testing and validation.
 
 ## 📚 Selected publications
 
 **Multi-Compartment Volume Conductor with Complete Electrode Model: Simulated Stereo-EEG Source Localization Using Brainstorm-Zeffiro Plugin**  
 **F. Galaz Prieto**, T. Medani, C. Chinara, R. M. Leahy, S. Pursiainen  
-*IEEE/EMBS Conference on Neural Engineering (NER 2025), proceedings published 2026* · [Publication](https://researchportal.tuni.fi/en/publications/multi-compartment-volume-conductor-with-complete-electrode-model-/) · [arXiv](https://arxiv.org/abs/2602.00684)
+*IEEE/EMBS NER 2025 (published 2026)* · [Publication](https://researchportal.tuni.fi/en/publications/multi-compartment-volume-conductor-with-complete-electrode-model-/) · [arXiv](https://arxiv.org/abs/2602.00684)
 
 **Lattice layout and optimizer effect analysis for generating optimal transcranial electrical stimulation (tES) montages through the metaheuristic L1L1 method**  
 **F. Galaz Prieto**, M. Samavaki, S. Pursiainen  
@@ -53,9 +40,8 @@
 
 ## 🧪 Selected projects
 
-- [**Zeffiro Interface**](https://github.com/NandoGalaz/zeffiro_interface): Contributions to FEM-based head modeling, source imaging and electrical stimulation optimization, including the ES Workbench.
+- [**Zeffiro Interface**](https://github.com/NandoGalaz/zeffiro_interface): FEM-based brain imaging and stimulation optimization.
 - [**Brainstorm**](https://github.com/NandoGalaz/brainstorm3): Electrophysiological data processing and source imaging.
-- **BST-2-ZI:** MATLAB-based integration of Brainstorm and Zeffiro Interface for multi-compartment head modeling and electrophysiological source localization. [Publication](https://arxiv.org/abs/2602.00684)
 
 ## 🛠️ Tech
 
@@ -70,7 +56,6 @@
 ![Brainstorm](https://img.shields.io/badge/Brainstorm-365B80)
 ![FreeSurfer](https://img.shields.io/badge/FreeSurfer-365B80)
 ![SPM12](https://img.shields.io/badge/SPM12-365B80)
-![DUNEuro](https://img.shields.io/badge/DUNEuro-365B80)
 
 **Software development & documentation**  
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
